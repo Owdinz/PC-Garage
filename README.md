@@ -52,12 +52,12 @@ PAGES:
 11. profile-settings.html - Account management page for editing user details, shipping address, and password.
 12. updated cart.php - with delete buttons & tells the user if they don't have anything in their cart
 13. removed images folder
-## 11/06/2026 (Aytona)
+## 11/06/2026 
 14. cart.php - fixed and connected to cart.js done
 15. checkout.php - connected to checkout.js done
 16. cart.htm - connected to checkout done
 17. custom.html - added and connected to its own js.
-## 11/10/2026 (Gundran)
+## 11/10/2026 
 18. auth-guard.js: Route protection script that checks for isLoggedIn before allowing access to user pages.
 19. buy-sell.html: Buy, sell, and hardware trade-in appraisal page with active listing tracker.
 20. shop-filtered.html: Filtered shop interface with price range slider, category checkboxes, brand filters, and sorting dropdowns.
@@ -76,7 +76,7 @@ PAGES:
 33. Refactored checkout.js to calculate live order total (#checkout-total-display), clear cart state on submit, and redirect to deliver.html.
 34. Connected product.php "Add to cart" button to CartManager.addItem() with user feedback alert.
 35. Connected custom-summary.html "Add Entire Rig to Cart" action to serialize hardware rig array into CartManager before navigating to cart.php.
-## 11/24/2026 (Tenorio)
+## 11/24/2026 
 36. BUG-001 – Fixed login authentication bypass in `login.php` by removing automatic login state persistence and connecting credential validation to `login.php`.
 37. BUG-001 – Improved login error handling to keep unregistered users on the login page and display a sign-up instruction instead of redirecting to a separate PHP response page.
 38. BUG-002 – Connected the Sign Up form in `login.php` to `register.php`, adding input validation, duplicate email checking, password hashing, and database registration feedback.
@@ -88,7 +88,7 @@ PAGES:
 44. Restructured the login system by separating the login interface (`login.php`) from its authentication backend (`login-handler.php`).
 45. Updated navigation links and JavaScript redirects to reference PHP pages, resolving 404 Not Found errors caused by outdated HTML paths.
 46. Fixed outdated `.html` navigation links in `home.php`, `category.php`, and `about.php` by updating them to their corresponding `.php` pages. Corrected the Custom Gaming PCs link to `custom.php` to prevent 404 Not Found errors.
-## 11/24/2026 (Dela Fuente)
+## 11/24/2026  
 47. BUG-003 – Fixed login session mismatch by updating `auth-guard.js` to validate authenticated PHP sessions through the new `session-check.php` endpoint instead of relying on browser local storage. Restored access to protected pages after successful login.
 48. BUG-004 – Fixed user profile information not saving to MySQL by connecting `profile.php` and `profile-settings.php` to the authenticated user's database record. Implemented persistent updates for personal details, shipping information, and password changes with current-password verification, secure hashing, and input validation.
 49. BUG-005 – Implemented database-backed hardware appraisal submissions using `trade-submit.php` and `trade-preview.php`. Added dynamic trade history, seller-specific access protection, and a hardware preview displaying submitted details, estimated value, and appraisal status.
